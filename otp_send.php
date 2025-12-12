@@ -1,0 +1,1 @@
+<?php /* Send OTP via SMS/email */ ?>

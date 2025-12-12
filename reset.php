@@ -1,0 +1,1 @@
+<?php /* Reset election */ ?>
